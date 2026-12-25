@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "platform": "macos",
+  "revision": 5701,
+  "build": "E57.1",
+  "version": "1.0.3",
+  "size": 3303589,
+  "sha256": "e7f3072af6a3d10e1804cc91beab44acc456dd7c573dd3221bfa0dca047e95ac",
+  "package_url": "https://github.com/paulinhomaesta/PaulinhoMaesta-VS/releases/download/E57.1/VS_Importer_E57_1_macOS.zip",
+  "notes": "Teste de atualização da E57 para E57.1. Mesmas funções, nova revisão assinada."
+}
